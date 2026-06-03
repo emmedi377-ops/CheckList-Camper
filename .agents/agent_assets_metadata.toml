@@ -1,8 +1,13 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "kXd_pEvy-NsOB0eVn-GWF"
 uri = "file://artifacts/camper-checklist/assets/images/icon.png"
 type = "image"
 title = "generated_image"
+
+[[outputs]]
+id = "lWm76MG64Okc3I7AU-6Ln"
+uri = "file://camper-checklist.tar.gz"
+type = "unspecified"
+title = "Camper Checklist — sorgente pronto per EAS build"
