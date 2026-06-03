@@ -18,6 +18,8 @@
       "bundleIdentifier": "com.camper.checklist"
     },
     "android": {
+      "package": "com.emmedi.camperchecklist",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#2D6A4F"
