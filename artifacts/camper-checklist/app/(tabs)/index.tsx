@@ -1,5 +1,5 @@
 import React from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useColors } from '@/hooks/useColors';
 import { ChecklistProvider } from '@/context/ChecklistContext';
 import AppHeader from '@/components/AppHeader';
@@ -22,6 +22,9 @@ function CamperApp() {
         <ProgressBar />
         <DeparturePlanner />
         <ChecklistSection />
+        <Text style={[styles.credit, { color: colors.mutedForeground }]}>
+          Coded by Emmedi
+        </Text>
       </ScrollView>
     </View>
   );
@@ -44,5 +47,13 @@ const styles = StyleSheet.create({
   },
   content: {
     paddingBottom: 40,
+  },
+  credit: {
+    fontSize: 12,
+    fontFamily: 'Inter_400Regular',
+    textAlign: 'center',
+    marginTop: 8,
+    marginBottom: 16,
+    letterSpacing: 0.3,
   },
 });
